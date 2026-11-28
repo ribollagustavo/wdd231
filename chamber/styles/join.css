@@ -11,15 +11,7 @@
     height: clamp(180px, 40vw, 400px);
     object-fit: cover;
     aspect-ratio: 1000 / 400;
-}
-
-/* ── Common Card Styling ── */
-.card {
-    background-color: white;
-    border-radius: 12px;
-    box-shadow: 0 2px 8px rgba(27, 58, 107, 0.07);
-    border-top: 3px solid var(--primary);
-    padding: 1rem;
+    border-radius: 10px;
 }
 
 /* ── Join Form Structure ── */
