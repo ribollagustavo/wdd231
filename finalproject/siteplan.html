@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PageTurner Hub - Site Plan</title>
+    <meta name="description"
+        content="A site plan for my PageTurner Hub project, detailing target audience scenarios, color palette definitions, custom typography mappings, and layout wireframes.">
+    <meta name="author" content="Gustavo Ribolla">
+
+    <link rel="stylesheet" href="styles/siteplan.css">
+    <link rel="icon" href="images/favicon.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Lora:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <script src="scripts/common.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <h1>PageTurner Hub</h1>
+        <p>Your personal book tracking companion</p>
+    </header>
+    <main>
+        <section>
+            <h2>Site Name</h2>
+            <p><strong>PageTurner Hub</strong></p>
+            <p>The name combines PageTurner — a common phrase for a book that is hard to put down — with Hub, conveying
+                a central place
+                to manage all things reading. The name is memorable, describes the purpose immediately, and appeals to
+                book enthusiasts
+                of all ages.</p>
+            <p><em>Optional domain:</em> pageturnerhub.com</p>
+        </section>
+
+        <section>
+            <h2>Site Purpose</h2>
+            <p>PageTurner Hub provides book lovers with a personal reading tracker, a browsable book library with
+                filtering and search,
+                and a log form to record completed books and reading goals. The site helps users discover new titles,
+                track their
+                progress, and stay motivated through an organized, responsive interface backed by localStorage
+                persistence.</p>
+        </section>
+
+        <section>
+            <h2>Scenarios</h2>
+            <ul>
+                <li>I want to keep track of books I have already read and see my progress at a glance — where can I log
+                    my completed books
+                    and set a yearly reading goal?</li>
+                <li>I am looking for a new book to read this weekend — can I browse by genre or filter by rating to find
+                    something that
+                    suits my mood?</li>
+                <li>I heard a great literary quote today and want to find more like it — does the site feature
+                    inspirational reading content
+                    on the home page?</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Color Scheme</h2>
+            <p><strong>Primary Color:</strong> #3b2f2f (Espresso) — Extensively applied to header backgrounds, footer
+                backgrounds, and structural container borders for sharp layout separation.</p>
+            <p><strong>Secondary Color:</strong> #7c4f2f (Cognac) — Sized for major actionable click interactions,
+                context links, search query submissions, and hover effects.</p>
+            <p><strong>Accent Color:</strong> #f0e6d8 (Parchment) — Acts as the canvas fill layer behind content display
+                cards, tags, and reading progress list modules.</p>
+            <p><strong>Background Color:</strong> #4a7c59 (Leaf) — Dedicated to tracking accomplishments, complete
+                statuses, high star reviews, and success notifications.</p>
+            <p><strong>Text Color:</strong> #2c2c2a (Charcoal) — Applied to body text and parameters inside containers
+                to maintain clear contrast and accessibility ratings.</p>
+            <p><strong>Link Color:</strong> #f7f4ef (Ivory) — Controls textual elements positioned directly on
+                high-contrast dark sections like headers and footers.</p>
+        </section>
+
+        <section>
+            <h2>Typography</h2>
+            <p><strong>Heading & Hero text:</strong> 'Lora', serif — Sized to add a literary feel to headings, titles,
+                and inspirational quotes.</p>
+            <p><strong>Body Font:</strong> 'Inter', sans-serif — Sized to optimize user interface elements, book
+                summaries, logging inputs, and navigation links.</p>
+            <p><strong>Metadata & data values:</strong> 'JetBrains Mono', monospace — Applied to book metrics, counts,
+                user statistics, timestamps, and page figures.</p>
+        </section>
+
+        <section>
+            <h2>Wireframes</h2>
+            <div class="wireframes">
+                <picture>
+                    <source src="images/wireframes.webp" type="image/webp">
+                    <img src="images/wireframes.png" alt="PageTurner Hub Layout Wireframes" loading="lazy">
+                </picture>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; <span id="currentyear"></span> Gustavo Ribolla | WDD231 Siteplan</p>
+        <p>Last Modified: <span id="lastModified"></span></p>
+    </footer>
+</body>
+
+</html>

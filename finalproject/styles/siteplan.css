@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    /* Color Palette Core Variables */
+    --primary: #3b2f2f;
+    /* Espresso */
+    --secondary: #7c4f2f;
+    /* Cognac */
+    --accent: #f0e6d8;
+    /* Parchment */
+    --leaf: #4a7c59;
+    /* Leaf green */
+    --text: #2c2c2a;
+    /* Charcoal text */
+    --ivory: #f7f4ef;
+    /* High Contrast Light */
+
+    /* Document Font Configuration mappings */
+    --heading-font: 'Lora', serif;
+    --body-font: 'Inter', sans-serif;
+    --mono-font: 'JetBrains Mono', monospace;
+}
+
+body {
+    margin: 0;
+    font-family: var(--body-font);
+    background-color: var(--accent);
+    /* Parchment color theme backdrop */
+    color: var(--text);
+    line-height: 1.6;
+}
+
+header,
+footer {
+    background-color: var(--primary);
+    color: var(--ivory);
+    text-align: center;
+    padding: 25px 20px;
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    font-size: 2.2rem;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-family: var(--body-font);
+    font-weight: 300;
+    color: var(--accent);
+}
+
+main {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+section {
+    background-color: var(--ivory);
+    border-left: 5px solid var(--secondary);
+    margin-bottom: 25px;
+    padding: 20px;
+    border-radius: 0 8px 8px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+h2 {
+    font-family: var(--heading-font);
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-size: 1.5rem;
+    border-bottom: 1px solid var(--accent);
+    padding-bottom: 5px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+    font-family: var(--body-font);
+}
+
+p {
+    margin-bottom: 10px;
+}
+
+strong {
+    color: var(--primary);
+}
+
+.wireframes img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--primary);
+    margin-top: 10px;
+    border-radius: 4px;
+}
+
+footer p {
+    font-family: var(--mono-font);
+    font-size: 0.85rem;
+    margin: 5px 0;
+}
