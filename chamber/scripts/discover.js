@@ -53,8 +53,8 @@ function displayPlaces(placesList) {
                     alt="${place.name}"
                     loading="lazy"
                     decoding="async"
-                    width="${places.width}"
-                    height="${places.height}">
+                    width="${place.width}"
+                    height="${place.height}">
             </figure>
             <div class="place-content">
                 <address>${place.address}</address>
