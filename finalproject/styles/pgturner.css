@@ -326,8 +326,9 @@ section:nth-child(even) {
 /* =====================
    QUOTE ROTATOR
    ===================== */
-.quotes-section {
-    background: var(--primary) !important;
+/* "section." raises specificity to match section:nth-child(even); this rule comes later, so it wins. */
+section.quotes-section {
+    background: var(--primary);
     color: var(--ivory);
     text-align: center;
     padding: 3rem 1.25rem;
@@ -751,11 +752,12 @@ section:nth-child(even) {
     padding: 0.75rem 0.5rem;
 }
 
-.modal-stat-value {
+/* ".modal" prefix raises specificity so this color always wins */
+.modal .modal-stat-value {
     font-family: var(--mono-font);
     font-size: 1.1rem;
     font-weight: 700;
-    color: var(--text) !important;
+    color: var(--text);
     display: block;
 }
 
@@ -1030,7 +1032,7 @@ section:nth-child(even) {
 
 .empty-log {
     text-align: center;
-    color: var(--text) !important;
+    color: var(--text);
     padding: 2rem;
     font-size: 0.9rem;
 }
@@ -1158,16 +1160,6 @@ footer span {
     clip: rect(0, 0, 0, 0);
 }
 
-@media (prefers-reduced-motion: reduce) {
-
-    *,
-    *::before,
-    *::after {
-        animation-duration: 0.01ms !important;
-        transition-duration: 0.01ms !important;
-    }
-}
-
 .no-results {
     text-align: center;
     padding: 3rem 1rem;
@@ -1179,4 +1171,38 @@ footer span {
 .book-meta span,
 .book-card span {
     color: #444442;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    #menu,
+    #menu .line1,
+    #menu .line2,
+    #menu .line3,
+    .nav-links a,
+    .button-primary,
+    .button-outline,
+    #quote-text,
+    .quote-dot,
+    .filter-bar input,
+    .filter-bar select,
+    .book-card,
+    .modal-close,
+    .form-field input,
+    .form-field select,
+    .form-field textarea,
+    .star-btn,
+    .submit-btn,
+    .progress-bar-fill,
+    .log-entry-delete,
+    footer img {
+        transition: none;
+    }
+
+    .modal {
+        animation: none;
+    }
 }

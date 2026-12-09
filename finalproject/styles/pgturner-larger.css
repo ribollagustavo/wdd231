@@ -36,7 +36,7 @@
     }
 
     .nav-links {
-        display: flex !important;
+        display: flex;
         flex-direction: row;
         border-top: none;
         padding: 0;
@@ -165,9 +165,8 @@
         padding: 4rem 2rem;
     }
 
-    /* Quotes */
-    .quotes-section {
-        padding: 4rem 2rem !important;
+    section.quotes-section {
+        padding: 4rem 2rem;
     }
 }
 
