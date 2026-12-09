@@ -34,7 +34,7 @@
     <link rel="stylesheet" href="styles/pgturner-large.css">
 
     <script src="scripts/common.js" defer></script>
-    <script type="module" src="scripts/log.js" defer></script>
+    <script type="module" src="scripts/log.js"></script>
 </head>
 
 <body>
@@ -71,12 +71,12 @@
                         <label for="bookTitle">Book Title *</label>
                         <input type="text" id="bookTitle" name="title" required placeholder="e.g., The Great Gatsby">
                     </div>
-                
+
                     <div class="form-field">
                         <label for="bookAuthor">Author *</label>
                         <input type="text" id="bookAuthor" name="author" required placeholder="e.g., F. Scott Fitzgerald">
                     </div>
-                
+
                     <div class="form-fields-row">
                         <div class="form-field">
                             <label for="bookGenre">Genre</label>
@@ -97,15 +97,15 @@
                             <input type="number" id="bookPages" name="pages" min="1" placeholder="320">
                         </div>
                     </div>
-                
+
                     <div class="form-field">
                         <label for="bookFinishDate">Date Finished *</label>
                         <input type="date" id="bookFinishDate" name="finishDate" required>
                     </div>
-                
+
                     <div class="form-field">
-                        <label>Your Rating</label>
-                        <div class="rating-input">
+                        <label id="ratingLabel">Your Rating</label>
+                        <div class="rating-input" role="group" aria-labelledby="ratingLabel">
                             <button type="button" class="star-btn" data-value="1" aria-label="1 Star">★</button>
                             <button type="button" class="star-btn" data-value="2" aria-label="2 Stars">★</button>
                             <button type="button" class="star-btn" data-value="3" aria-label="3 Stars">★</button>
@@ -114,15 +114,18 @@
                         </div>
                         <input type="hidden" id="bookRating" name="rating" value="0">
                     </div>
-                
+
                     <div class="form-field">
-                        <label for="bookNotes">Thoughts & Notes</label>
+                        <label for="bookNotes">Thoughts &amp; Notes</label>
                         <textarea id="bookNotes" name="notes" placeholder="What stayed with you after finishing this book?"></textarea>
                     </div>
-                
+
                     <button type="submit" class="submit-btn">Save Entry to Log</button>
                 </form>
-                
+            </section>
+
+            <section class="goals-section">
+                <h2>Reading Goal</h2>
                 <div class="goal-form">
                     <h3>Configure Target</h3>
                     <div class="form-fields-row">
@@ -132,6 +135,8 @@
                         </div>
                     </div>
                 </div>
+            </section>
+        </div>
 
         <div class="log-entries-full">
             <section class="log-entries-section">
@@ -145,13 +150,13 @@
 
     <footer>
         <a href="https://github.com/ribollagustavo?tab=repositories" aria-label="GitHub Profile">
-            <img src="images/logo-github.svg" alt="GitHub" width="22" height="22">
+            <img src="images/logo-github.svg" alt="" width="22" height="22">
         </a>
         <a href="https://www.linkedin.com/in/gustavo-ribolla/" aria-label="LinkedIn Profile">
-            <img src="images/logo-linkedin.svg" alt="LinkedIn" width="22" height="22">
+            <img src="images/logo-linkedin.svg" alt="" width="22" height="22">
         </a>
         <a href="https://www.loom.com/share/c1919b1c40094cbf945ebcaa7f0b47ce" aria-label="Loom video">
-            <img src="images/loom-logo.svg" alt="Loom video demonstration" width="22" height="22">
+            <img src="images/loom-logo.svg" alt="" width="22" height="22">
         </a>
         <p>&copy; <span id="currentyear"></span> Gustavo Ribolla</p>
         <p class="footer-last-modified">Last Modified: <span id="lastmodified"></span></p>
