@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library | PageTurner Hub</title>
+    <meta name="description"
+        content="Discover a world of books at PageTurner Hub's Library. Explore our extensive collection, find your next read, and immerse yourself in the joy of reading.">
+    <meta name="author" content="Gustavo Ribolla">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ribollagustavo.github.io/wdd231/finalproject/library.html">
+
+    <meta property="og:title" content="Library | PageTurner Hub">
+    <meta property="og:description"
+        content="Discover a world of books at PageTurner Hub's Library. Explore our extensive collection, find your next read, and immerse yourself in the joy of reading.">
+    <meta property="og:image" content="https://ribollagustavo.github.io/wdd231/finalproject/images/pgturner.webp">
+    <meta property="og:url" content="https://ribollagustavo.github.io/wdd231/finalproject/library.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Library | PageTurner Hub">
+    <meta name="twitter:description" content="Discover a world of books at PageTurner Hub's Library.">
+
+    <link rel="icon" href="images/pgturner.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/pgturner.css">
+    <link rel="stylesheet" href="styles/pgturner-large.css">
+
+    <script src="scripts/common.js" defer></script>
+    <script type="module" src="scripts/library.js"></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="home.html" class="nav-logo">
+                <img src="images/pgturner.webp" alt="PageTurner Hub Logo" width="52" height="52">
+            </a>
+            <span class="site-title">PageTurner Hub</span>
+            <button id="menu" aria-label="Toggle Navigation Menu">
+                <span class="line1"></span>
+                <span class="line2"></span>
+                <span class="line3"></span>
+            </button>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html">Home</a>
+            <a href="library.html" aria-current="page">Library</a>
+            <a href="log.html">Reading Log</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="library-header">
+            <h1>Curated Book Library</h1>
+            <p>Explore high-rated books or filter dynamically to match your mood.</p>
+        </section>
+
+        <div class="filter-bar">
+            <div class="filter-bar-row">
+                <input type="text" id="searchInput" placeholder="Search by title, author, or genre..."
+                    aria-label="Search books">
+                <select id="genreFilter" aria-label="Filter by genre">
+                    <option value="all">All Genres</option>
+                    <option value="fiction">Fiction</option>
+                    <option value="dystopian">Dystopian</option>
+                    <option value="fantasy">Fantasy</option>
+                    <option value="mystery">Mystery</option>
+                    <option value="sci-fi">Sci-Fi</option>
+                    <option value="romance">Romance</option>
+                    <option value="biography">Biography</option>
+                    <option value="self-help">Self-Help</option>
+                </select>
+                <select id="sortBy" aria-label="Sort books by">
+                    <option value="default">Sort Options</option>
+                    <option value="title">Title (A-Z)</option>
+                    <option value="author">Author (A-Z)</option>
+                    <option value="rating">Highest Rated</option>
+                    <option value="pages">Page Count</option>
+                </select>
+            </div>
+            <div class="book-count"><span id="displayedCount">0</span> of <span id="totalCount">0</span> books visible
+            </div>
+        </div>
+
+        <section class="books-section">
+            <div class="books-grid" id="booksGrid">
+            </div>
+        </section>
+
+        <div class="modal-overlay" id="modalOverlay">
+            <div class="modal">
+                <div class="modal-header">
+                    <img src="images/pgturner.webp" alt="Placeholder Book Cover" class="modal-cover" id="modalCover">
+                    <div class="modal-header-info">
+                        <span class="modal-genre" id="modalGenre">GENRE</span>
+                        <h2 class="modal-title" id="modalTitle">Book Title</h2>
+                        <p class="modal-author" id="modalAuthor">by Author Name</p>
+                    </div>
+                    <button class="modal-close" id="closeModal" aria-label="Close detailed view">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <div class="modal-stats">
+                        <div class="modal-stat">
+                            <span class="modal-stat-value" id="modalRating">0.0</span>
+                            <span class="modal-stat-label">Rating</span>
+                        </div>
+                        <div class="modal-stat">
+                            <span class="modal-stat-value" id="modalPages">0</span>
+                            <span class="modal-stat-label">Pages</span>
+                        </div>
+                        <div class="modal-stat">
+                            <span class="modal-stat-value" id="modalYear">0000</span>
+                            <span class="modal-stat-label">Published</span>
+                        </div>
+                    </div>
+                    <p class="modal-description" id="modalDescription">Detailed information about this selection.</p>
+                    <div class="modal-actions">
+                        <a href="log.html" class="button-primary" id="modalLogLink">Log This Book →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="https://github.com/ribollagustavo?tab=repositories" aria-label="GitHub Profile">
+            <img src="images/logo-github.svg" alt="GitHub" width="22" height="22">
+        </a>
+        <a href="https://www.linkedin.com/in/gustavo-ribolla/" aria-label="LinkedIn Profile">
+            <img src="images/logo-linkedin.svg" alt="LinkedIn" width="22" height="22">
+        </a>
+        <a href="https://www.loom.com/share/2263e736c520437289af9f424f22244e" aria-label="Loom video">
+            <img src="images/loom-logo.svg" alt="Loom video demonstration" width="22" height="22">
+        </a>
+        <p>&copy; <span id="currentyear"></span> Gustavo Ribolla</p>
+        <p class="footer-last-modified">Last Modified: <span id="lastmodified"></span></p>
+    </footer>
+</body>
+
+</html>
