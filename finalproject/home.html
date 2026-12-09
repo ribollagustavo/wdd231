@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | PageTurner Hub</title>
+    <meta name="description"
+        content="Welcome to PageTurner Hub, designed for book lovers. Discover new releases, explore our collections, and connect with fellow readers.">
+    <meta name="author" content="Gustavo Ribolla">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://ribollagustavo.github.io/wdd231/finalproject/home.html">
+
+    <meta property="og:title" content="Home | PageTurner Hub">
+    <meta property="og:description"
+        content="Welcome to PageTurner Hub, designed for book lovers. Discover new releases, explore our collections, and connect with fellow readers.">
+    <meta property="og:image" content="https://ribollagustavo.github.io/wdd231/finalproject/images/pgturner.webp">
+    <meta property="og:url" content="https://ribollagustavo.github.io/wdd231/finalproject/home.html">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Home | PageTurner Hub">
+    <meta name="twitter:description" content="Welcome to PageTurner Hub, your ultimate digital book tracker.">
+
+    <link rel="icon" href="images/pgturner.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/pgturner.css">
+    <link rel="stylesheet" href="styles/pgturner-large.css">
+
+    <script src="scripts/common.js" defer></script>
+    <script src="scripts/home.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="home.html" class="nav-logo">
+                <img src="images/pgturner.webp" alt="PageTurner Hub Logo" width="52" height="52">
+            </a>
+            <span class="site-title">PageTurner Hub</span>
+            <button id="menu" aria-label="Toggle Navigation Menu">
+                <span class="line1"></span>
+                <span class="line2"></span>
+                <span class="line3"></span>
+            </button>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html" aria-current="page">Home</a>
+            <a href="library.html">Library</a>
+            <a href="log.html">Reading Log</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <span class="hero-tag">Track your literary path</span>
+            <h1>Every book read is a <em>journey</em> remembered.</h1>
+            <p>PageTurner Hub lets you log your books, track your reading goals, and review your top picks all in one
+                clean place.</p>
+            <div class="hero-cta">
+                <a href="log.html" class="button-primary">Log a Book Now</a>
+                <a href="library.html" class="button-outline">Browse Library</a>
+            </div>
+        </section>
+
+        <section>
+            <span class="section-label">Why use PageTurner?</span>
+            <h2 class="section-title">Cultivate a healthier reading habit</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <span class="benefit-icon">📈</span>
+                    <div>
+                        <h3>Track Habits</h3>
+                        <p>Keep a detailed visual record of every book finished and monitor metrics over time.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🎯</span>
+                    <div>
+                        <h3>Set Targets</h3>
+                        <p>Establish annual volume benchmarks and watch dynamic progress bars update instantly.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">💬</span>
+                    <div>
+                        <h3>Save Reviews</h3>
+                        <p>Preserve your star ratings, impressions, and structural summaries safely in storage.</p>
+                    </div>
+                </div>
+                <div class="benefit-card">
+                    <span class="benefit-icon">🔍</span>
+                    <div>
+                        <h3>Filter Easily</h3>
+                        <p>Quickly scan through your personalized directory sorted smoothly by genre or author.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="quotes-section">
+            <div class="quote-display">
+                <span class="quote-mark">“</span>
+                <p id="quote-text">A reader lives a thousand lives before he dies. The man who never reads lives only
+                    one.</p>
+                <p id="quote-author">— George R.R. Martin</p>
+                <div class="quote-nav" id="quoteDots" role="region" aria-label="Quote navigation"></div>
+            </div>
+        </section>
+
+        <section class="cta-section">
+            <span class="section-label">Ready to start?</span>
+            <h2 class="section-title">Your reading journey begins here.</h2>
+            <p class="cta-description">Explore the library, log your first finished book, and set a goal for the year.
+                It only takes a minute.</p>
+            <a href="log.html" class="button-primary">Get Started →</a>
+        </section>
+    </main>
+
+    <footer>
+        <a href="https://github.com/ribollagustavo?tab=repositories" aria-label="GitHub Profile">
+            <img src="images/logo-github.svg" alt="GitHub" width="22" height="22">
+        </a>
+        <a href="https://www.linkedin.com/in/gustavo-ribolla/" aria-label="LinkedIn Profile">
+            <img src="images/logo-linkedin.svg" alt="LinkedIn" width="22" height="22">
+        </a>
+        <a href="https://www.loom.com/share/2263e736c520437289af9f424f22244e" aria-label="Loom video">
+            <img src="images/loom-logo.svg" alt="Loom video demonstration" width="22" height="22">
+        </a>
+        <p>&copy; <span id="currentyear"></span> Gustavo Ribolla</p>
+        <p class="footer-last-modified">Last Modified: <span id="lastmodified"></span></p>
+    </footer>
+</body>
+
+</html>
