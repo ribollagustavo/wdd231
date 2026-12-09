@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Logged | PageTurner Hub</title>
+    <meta name="description" content="Book successfully logged to your PageTurner Hub reading log.">
+    <meta name="author" content="Gustavo Ribolla">
+    <meta name="robots" content="noindex">
+
+    <link rel="icon" href="images/pgturner.ico">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&family=Lora:ital,wght@0,400..700;1,400..700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/pgturner.css">
+    <link rel="stylesheet" href="styles/pgturner-large.css">
+
+    <script src="scripts/common.js" defer></script>
+    <script src="scripts/log-action.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="header-top">
+            <a href="home.html" class="nav-logo">
+                <img src="images/pgturner.webp" alt="PageTurner Hub Logo" width="52" height="52">
+            </a>
+            <span class="site-title">PageTurner Hub</span>
+            <button id="menu" aria-label="Toggle Navigation Menu">
+                <span class="line1"></span>
+                <span class="line2"></span>
+                <span class="line3"></span>
+            </button>
+        </div>
+        <nav class="nav-links" id="navLinks">
+            <a href="home.html">Home</a>
+            <a href="library.html">Library</a>
+            <a href="log.html">Reading Log</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="action-page">
+            <div class="action-success">
+                <span class="check-icon">✅</span>
+                <h2 id="successTitle">Book successfully logged!</h2>
+                <p class="action-success-subtext">Your reading log has been saved.</p>
+            </div>
+
+            <div class="submitted-data">
+                <h3>Submitted Details</h3>
+                <div id="submittedData">
+                    <p class="loading-text">Loading…</p>
+                </div>
+            </div>
+
+            <div class="action-buttons-wrap">
+                <a href="log.html" class="button-primary">← Back to Log</a>
+                <a href="library.html" class="button-outline">Browse Library</a>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <a href="https://github.com/ribollagustavo?tab=repositories" aria-label="GitHub Profile">
+            <img src="images/logo-github.svg" alt="GitHub" width="22" height="22">
+        </a>
+        <a href="https://www.linkedin.com/in/gustavo-ribolla/" aria-label="LinkedIn Profile">
+            <img src="images/logo-linkedin.svg" alt="LinkedIn" width="22" height="22">
+        </a>
+        <a href="https://www.loom.com/share/2263e736c520437289af9f424f22244e" aria-label="Loom video">
+            <img src="images/loom-logo.svg" alt="Loom video demonstration" width="22" height="22">
+        </a>
+        <p>&copy; <span id="currentyear"></span> Gustavo Ribolla</p>
+        <p class="footer-last-modified">Last Modified: <span id="lastmodified"></span></p>
+    </footer>
+</body>
+
+</html>
